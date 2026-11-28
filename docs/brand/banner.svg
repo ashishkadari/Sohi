@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 400" width="1280" height="400" role="img" aria-label="Sohi: a voice assistant that lives in the corner of your screen">
+  <defs><linearGradient id="hoodB" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3B0A15"/><stop offset="1" stop-color="#16040A"/></linearGradient>
+    <filter id="glowB" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="2.6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <radialGradient id="halo" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#B0122A" stop-opacity=".35"/><stop offset="1" stop-color="#B0122A" stop-opacity="0"/></radialGradient>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#FFFFFF" opacity=".025"/></pattern>
+  </defs>
+  <rect width="1280" height="400" fill="#0E0E11"/>
+  <path d="M1280 0 L420 400 L560 400 Z" fill="#B0122A" opacity="0.07"/><path d="M1280 0 L700 400 L790 400 Z" fill="#B0122A" opacity="0.05"/><path d="M1280 0 L900 400 L1010 400 Z" fill="#B0122A" opacity="0.08"/><path d="M1280 0 L1120 400 L1180 400 Z" fill="#B0122A" opacity="0.05"/><path d="M1280 0 L-200 400 L80 400 Z" fill="#B0122A" opacity="0.04"/>
+  <circle cx="1010" cy="200" r="190" fill="url(#halo)"/>
+  <g fill="none" stroke="#B0122A" stroke-width="3" stroke-linecap="square" opacity=".9">
+    <path d="M880 86 V60 H906" /><path d="M1140 86 V60 H1114" /><path d="M880 314 V340 H906" /><path d="M1140 314 V340 H1114" />
+  </g>
+  <rect x="880" y="60" width="260" height="280" fill="none" stroke="#B0122A" stroke-opacity=".25"/>
+  <g transform="translate(890 70) scale(1.875)">
+    <path d="M64 12 C81 20 89 38 89 56 L106 114 L22 114 L39 56 C39 38 47 20 64 12 Z" fill="url(#hoodB)" stroke="#B0122A" stroke-width="2.5" stroke-linejoin="round"/>
+    <ellipse cx="64" cy="58" rx="17" ry="21" fill="#0A0406"/>
+    <g filter="url(#glowB)" fill="#FF4D5E"><circle cx="56.5" cy="57" r="5"/><circle cx="71.5" cy="57" r="5"/></g>
+    <circle cx="56.5" cy="57" r="2" fill="#FFD3D8"/><circle cx="71.5" cy="57" r="2" fill="#FFD3D8"/>
+    <path d="M64 84 V90" stroke="#B0122A" stroke-width="2" stroke-linecap="round" opacity=".7"/>
+    <path d="M55 99 H73" stroke="#FF4D5E" stroke-width="3" stroke-linecap="round" opacity=".85"/>
+  </g>
+  <g transform="translate(96 116)" fill="none" stroke="#EDEDED" stroke-width="13" stroke-linejoin="miter" stroke-linecap="square"><path d="M70 0 H10 L0 10 V40 L10 50 H60 L70 60 V90 L60 100 H0" transform="translate(0 0)"/><path d="M10 0 H60 L70 10 V90 L60 100 H10 L0 90 V10 Z" transform="translate(100 0)"/><path d="M0 0 V100 M70 0 V100 M0 50 H70" transform="translate(200 0)"/>
+    <path d="M300 0 V100" stroke="#FF4D5E"/>
+  </g>
+  <g font-family="Cascadia Code, Consolas, 'SF Mono', Menlo, monospace">
+    <text x="96" y="276" font-size="26" fill="#EDEDED" opacity=".88">a voice assistant that lives</text>
+    <text x="96" y="312" font-size="26" fill="#EDEDED" opacity=".88">in the corner of your screen.</text>
+    <text x="96" y="84" font-size="15" fill="#FF4D5E" letter-spacing="3">// WINDOWS 11 · RUST · 2.4 MB</text>
+  </g>
+  <rect width="1280" height="400" fill="url(#scan)"/>
+</svg>
