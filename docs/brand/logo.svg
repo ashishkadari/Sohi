@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="Sohi">
+  <defs><linearGradient id="hoodL" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3B0A15"/><stop offset="1" stop-color="#16040A"/></linearGradient>
+    <filter id="glowL" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="2.6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+  <rect width="128" height="128" rx="24" fill="#0E0E11"/>
+  <g transform="translate(0 0) scale(1)">
+    <path d="M64 12 C81 20 89 38 89 56 L106 114 L22 114 L39 56 C39 38 47 20 64 12 Z" fill="url(#hoodL)" stroke="#B0122A" stroke-width="2.5" stroke-linejoin="round"/>
+    <ellipse cx="64" cy="58" rx="17" ry="21" fill="#0A0406"/>
+    <g filter="url(#glowL)" fill="#FF4D5E"><circle cx="56.5" cy="57" r="5"/><circle cx="71.5" cy="57" r="5"/></g>
+    <circle cx="56.5" cy="57" r="2" fill="#FFD3D8"/><circle cx="71.5" cy="57" r="2" fill="#FFD3D8"/>
+    <path d="M64 84 V90" stroke="#B0122A" stroke-width="2" stroke-linecap="round" opacity=".7"/>
+    <path d="M55 99 H73" stroke="#FF4D5E" stroke-width="3" stroke-linecap="round" opacity=".85"/>
+  </g>
+</svg>
